@@ -1,0 +1,18 @@
+{
+  "name": "lz-incident-digest-agent",
+  "version": "2.0.0",
+  "description": "Claude agent for daily/weekly Engineering incident digests — Datadog + Slack + Glean.",
+  "main": "scheduler.js",
+  "scripts": {
+    "start":        "node scheduler.js",
+    "daily":        "node scheduler.js --daily",
+    "weekly":       "node scheduler.js --weekly"
+  },
+  "dependencies": {
+    "dotenv":       "^16.4.5",
+    "node-cron":    "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
